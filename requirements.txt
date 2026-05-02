@@ -1,0 +1,13 @@
+playwright==1.44.0
+requests==2.32.3
+beautifulsoup4==4.12.3
+gspread==6.1.2
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+google-auth==2.30.0
+pandas==2.2.2
+python-dotenv==1.0.1
+rapidfuzz==3.9.3
+colorlog==6.8.2
+tenacity==8.3.0
+lxml==5.2.2
